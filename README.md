@@ -1,16 +1,73 @@
-# React + Vite
+🛡️ SafePulse-X
+Real-Time Emergency Detection & Alert System
+SafePulse-X is an intelligent safety system designed to detect abnormal motion or emergency situations using device sensors and automatically trigger alerts. It aims to provide quick response support in critical situations.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+📱 Motion Detection using device sensors (accelerometer)
+⚡ Real-time monitoring
+🚨 Automatic emergency trigger
+🎥 Video recording on detection
+📍 Location tracking (optional)
+🔔 Instant alerts/notifications
+🧠 Smart sensitivity control to avoid false triggers
 
-Currently, two official plugins are available:
+🛠️ Tech Stack
+Frontend: HTML, CSS, JavaScript
+Framework/Library: React (if used)
+APIs: Device Motion API, MediaRecorder API
+Tools: VS Code, GitHub
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+📂 Project Structure
+safePulse-x/
+│── src/
+│   ├── components/
+│   ├── hooks/
+│   ├── utils/
+│── public/
+│── README.md
+│── package.json
 
-## React Compiler
+⚙️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/your-username/safePulse-x.git
+2️⃣ Navigate to project folder
+cd safePulse-x
+3️⃣ Install dependencies
+npm install
+4️⃣ Run the project
+npm start
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📸 How It Works
+App continuously monitors motion data
+Detects sudden or abnormal movement
+Triggers emergency protocol
+Starts recording + sends alert
 
-## Expanding the ESLint configuration
+🔐 Permissions Required
+Camera 🎥
+Microphone 🎤
+Location 📍
+Motion Sensors 📱
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎯 Use Cases
+Personal safety app
+Accident detection
+Elderly monitoring
+Women safety solution
+Emergency alert system
+📈 Future Improvements
+AI-based motion analysis
+Cloud video storage
+SOS calling feature
+Integration with wearable devices
+Backend + database support
+🤝 Contributing
+
+Contributions are welcome!
+Feel free to fork this repo and submit a pull request.
+
+📄 License
+This project is licensed under the MIT License.
+
+👨‍💻 Author
+Himanshu Kumar
