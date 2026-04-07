@@ -3,7 +3,7 @@ Real-Time Emergency Detection & Alert System
 SafePulse-X is an intelligent safety system designed to detect abnormal motion or emergency situations using device sensors and automatically trigger alerts. It aims to provide quick response support in critical situations.
 
 🚀 Features
-📱 Motion Detection using device sensors (accelerometer)
+📱 Motion Detection using device sensors (accelerometer) 
 ⚡ Real-time monitoring
 🚨 Automatic emergency trigger
 🎥 Video recording on detection
